@@ -73,7 +73,7 @@
     "@vitest/coverage-v8": "^5.0.2",
     "esbuild": "^0.28.2",
     "husky": "^9.1.7",
-    "jsdom": "^30.0.1",
+    "jsdom": "^31.0.1",
     "prettier": "^3.9.6",
     "publint": "^0.3.23",
     "tsdown": "^0.23.0",
